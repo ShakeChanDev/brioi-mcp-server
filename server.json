@@ -1,0 +1,21 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.ShakeChanDev/brioi-mcp-server",
+  "title": "Brioi MCP Server",
+  "description": "Live Brioi multimodal AI API pricing lookup and cost estimation MCP server (no API key required).",
+  "websiteUrl": "https://brioi.com/en/pricing/",
+  "repository": {
+    "url": "https://github.com/ShakeChanDev/brioi-mcp-server",
+    "source": "github"
+  },
+  "version": "0.1.0",
+  "packages": [
+    {
+      "registryType": "oci",
+      "identifier": "ghcr.io/shakechandev/brioi-mcp-server:0.1.0",
+      "transport": {
+        "type": "stdio"
+      }
+    }
+  ]
+}

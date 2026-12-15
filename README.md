@@ -1,8 +1,21 @@
 # Brioi MCP Server
 
+[![Glama MCP Server Score](https://glama.ai/mcp/servers/ShakeChanDev/brioi-mcp-server/badges/score.svg)](https://glama.ai/mcp/servers/ShakeChanDev/brioi-mcp-server)
+
 Zero-dependency Model Context Protocol (MCP) server for checking live [Brioi](https://brioi.com/en/) multimodal AI API pricing (LLMs, video, image, and audio models) and estimating workload budgets directly inside Claude Desktop, Cursor, or Claude Code.
 
 No API key is required: all tools read Brioi's public live pricing catalog at [`https://brioi.com/pricing/data.json`](https://brioi.com/pricing/data.json) (5-minute in-memory cache).
+
+## Try Online on Glama
+
+You can view this server on the [Glama MCP Server Directory](https://glama.ai/mcp/servers/ShakeChanDev/brioi-mcp-server) before installing it locally:
+
+- Browse all exposed tools (`list_brioi_models`, `get_brioi_model_price`, `estimate_brioi_cost`) and check the server's quality score
+- Test the server online using [MCP Inspector](https://glama.ai/mcp/inspector)
+
+<a href="https://glama.ai/mcp/servers/ShakeChanDev/brioi-mcp-server">
+  <img width="380" height="200" src="https://glama.ai/mcp/servers/ShakeChanDev/brioi-mcp-server/badge" alt="Brioi MCP Server" />
+</a>
 
 ## Tools Included
 
@@ -16,7 +29,22 @@ No API key is required: all tools read Brioi's public live pricing catalog at [`
 
 ## Quick Start
 
-Requires Node.js 20+.
+### Option 1: Docker / GHCR (Official MCP Registry)
+
+Published in the Official MCP Registry as `io.github.ShakeChanDev/brioi-mcp-server`:
+
+```json
+{
+  "mcpServers": {
+    "brioi-pricing": {
+      "command": "docker",
+      "args": ["run", "-i", "--rm", "ghcr.io/shakechandev/brioi-mcp-server:0.1.0"]
+    }
+  }
+}
+```
+
+### Option 2: Run Locally with Node.js 20+
 
 ```bash
 git clone https://github.com/ShakeChanDev/brioi-mcp-server.git
@@ -24,8 +52,6 @@ cd brioi-mcp-server
 npm test
 node src/server.mjs
 ```
-
-### Claude Desktop / Cursor / Claude Code Config
 
 ```json
 {

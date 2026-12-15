@@ -1,0 +1,41 @@
+{
+  "name": "brioi-mcp-server",
+  "version": "0.1.0",
+  "description": "Zero-dependency MCP server for live Brioi multimodal AI API pricing (LLMs, video, image) and deterministic workload cost estimation.",
+  "type": "module",
+  "license": "MIT",
+  "author": "Brioi",
+  "bin": {
+    "brioi-mcp-server": "./src/server.mjs"
+  },
+  "files": [
+    "src/",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/ShakeChanDev/brioi-mcp-server.git"
+  },
+  "bugs": {
+    "url": "https://github.com/ShakeChanDev/brioi-mcp-server/issues"
+  },
+  "homepage": "https://brioi.com/en/integrations/",
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "ai-api",
+    "llm-pricing",
+    "video-api",
+    "seedance",
+    "claude",
+    "brioi"
+  ],
+  "scripts": {
+    "start": "node src/server.mjs",
+    "test": "node --test test/server.test.mjs"
+  }
+}

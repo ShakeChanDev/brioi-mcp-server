@@ -1,0 +1,273 @@
+{
+  "schemaVersion": "1.1",
+  "provider": "Brioi",
+  "providerUrl": "https://brioi.com/",
+  "pricingPageZh": "https://brioi.com/pricing/",
+  "pricingPageEn": "https://brioi.com/en/pricing/",
+  "liveConsolePricingUrl": "https://vip.brioi.com/pricing",
+  "liveConsolePricingUrlEn": "https://vip.brioi.com/pricing?lang=en",
+  "documentationUrlZh": "https://brioi.com/docs/",
+  "documentationUrlEn": "https://brioi.com/en/docs/",
+  "llmsFullZh": "https://brioi.com/llms-full.txt",
+  "llmsFullEn": "https://brioi.com/en/llms-full.txt",
+  "apiEndpoints": {
+    "openaiCompatible": "https://vip.brioi.com/v1",
+    "anthropicNative": "https://vip.brioi.com",
+    "geminiNative": "https://vip.brioi.com",
+    "asyncVideo": "https://vip.brioi.com/v1/videos",
+    "asyncImage": "https://vip.brioi.com/v1/images/async/generations"
+  },
+  "currency": "CNY",
+  "supportedCurrencies": [
+    "CNY",
+    "USD"
+  ],
+  "usdExchangeRate": 6.67,
+  "asOfDate": "2026-12-15",
+  "syncedAt": "2026-12-14T17:30:16.754Z",
+  "notes": {
+    "zh": "所有单价于 2026-12-15 自动同步自 Brioi 公开模型定价接口（vip.brioi.com/pricing）。中文用户以人民币 CNY 展示；英文及海外参考价按 1 USD = ¥6.67 折算。语言模型单价为当前公开最低起步价（不同服务线路单价不同，长上下文或快速模式可能另计）；结算以主站模型广场实时标价为准。",
+    "en": "All unit prices were synced on 2026-12-15 from Brioi's public pricing API (vip.brioi.com/pricing?lang=en). USD rates are converted using Brioi's reference rate of 1 USD = ¥6.67 CNY. Language model rates reflect lowest public starting rates across routes; always verify live USD/CNY rates at vip.brioi.com/pricing?lang=en."
+  },
+  "models": [
+    {
+      "id": "seedance-2-5",
+      "name": "Seedance 2.5",
+      "vendor": "ByteDance",
+      "category": "video",
+      "billing": "per_second",
+      "unit": "USD & CNY / second",
+      "startingRateUsd": 0.0482,
+      "perSecondUsd": {
+        "1080p": 0.269,
+        "480p": 0.0482,
+        "4k": 0.434,
+        "720p": 0.109
+      },
+      "startingRateCny": 0.3216,
+      "perSecondCny": {
+        "1080p": 1.7952,
+        "480p": 0.3216,
+        "4k": 2.8944,
+        "720p": 0.7248
+      },
+      "supportedProtocols": [
+        "openai-video"
+      ],
+      "displayZh": "¥0.3216 起/秒",
+      "displayEn": "From $0.0482 / sec (¥0.3216 CNY)",
+      "officialReference": {
+        "zh": "约 ¥1.51/秒（720p）· ¥3.74/秒（1080p）",
+        "en": "~$0.227/s (720p) · $0.561/s (1080p)",
+        "sourceName": "火山方舟",
+        "sourceNameEn": "Volcano Engine",
+        "sourceUrl": "https://docs.volcengine.com/docs/ark/model-pricing?lang=zh",
+        "checked": "2026-12-07"
+      },
+      "noteZh": "主力有声视频生成 · 4–30s · 真人素材自动过审",
+      "noteEn": "Flagship audiovisual video · 4–30s",
+      "modelPageZh": "https://brioi.com/models/seedance-2-5/",
+      "modelPageEn": "https://brioi.com/en/models/seedance-2-5/"
+    },
+    {
+      "id": "claude-opus-5-5",
+      "name": "Claude Opus 5.5",
+      "vendor": "Anthropic",
+      "category": "language",
+      "billing": "per_million_tokens",
+      "unit": "USD & CNY / 1M tokens (starting rate)",
+      "inputPer1MTokensUsd": 0.06,
+      "outputPer1MTokensUsd": 0.3,
+      "inputPer1MTokensCny": 0.4,
+      "outputPer1MTokensCny": 2,
+      "cacheReadPer1MTokensUsd": 0.003,
+      "cacheReadPer1MTokensCny": 0.02,
+      "supportedProtocols": [
+        "anthropic",
+        "openai"
+      ],
+      "isStartingRate": true,
+      "displayZh": "¥0.40 / ¥2.00 起/百万 Token（入/出）",
+      "displayEn": "From $0.06 / $0.30 / 1M tokens (in/out) (¥0.40 / ¥2.00 CNY)",
+      "officialReference": {
+        "zh": "$4.00 / $20.00 /M",
+        "en": "$4.00 / $20.00 / 1M",
+        "sourceName": "Anthropic",
+        "sourceUrl": "https://platform.claude.com/docs/en/about-claude/pricing",
+        "checked": "2026-12-07"
+      },
+      "noteZh": "1M 上下文 · 复杂推理与长程编程旗舰",
+      "noteEn": "1M context · flagship reasoning & coding",
+      "modelPageZh": "https://brioi.com/models/claude-opus-5-5/",
+      "modelPageEn": "https://brioi.com/en/models/claude-opus-5-5/"
+    },
+    {
+      "id": "claude-sonnet-5-5",
+      "name": "Claude Sonnet 5.5",
+      "vendor": "Anthropic",
+      "category": "language",
+      "billing": "per_million_tokens",
+      "unit": "USD & CNY / 1M tokens (starting rate)",
+      "inputPer1MTokensUsd": 0.03,
+      "outputPer1MTokensUsd": 0.15,
+      "inputPer1MTokensCny": 0.2,
+      "outputPer1MTokensCny": 1,
+      "cacheReadPer1MTokensUsd": 0.003,
+      "cacheReadPer1MTokensCny": 0.02,
+      "supportedProtocols": [
+        "anthropic",
+        "gemini",
+        "openai",
+        "openai-response"
+      ],
+      "isStartingRate": true,
+      "displayZh": "¥0.20 / ¥1.00 起/百万 Token（入/出）",
+      "displayEn": "From $0.03 / $0.15 / 1M tokens (in/out) (¥0.20 / ¥1.00 CNY)",
+      "officialReference": {
+        "zh": "$2.00 / $10.00 /M",
+        "en": "$2.00 / $10.00 / 1M",
+        "sourceName": "Anthropic",
+        "sourceUrl": "https://platform.claude.com/docs/en/about-claude/pricing",
+        "checked": "2026-12-07"
+      },
+      "noteZh": "Claude Code 研发主力均衡档",
+      "noteEn": "Balanced engineering & Claude Code workhorse",
+      "modelPageZh": "https://brioi.com/models/claude-sonnet-5-5/",
+      "modelPageEn": "https://brioi.com/en/models/claude-sonnet-5-5/"
+    },
+    {
+      "id": "gpt-image-2.6-flare",
+      "name": "GPT Image 2.6 Flare",
+      "vendor": "OpenAI",
+      "category": "image",
+      "billing": "capped_image_tokens",
+      "unit": "USD & CNY / 1M tokens, output floor per request, cap per image",
+      "ratesPer1MTokensCny": {
+        "textInput": 5,
+        "imageInput": 8,
+        "cachedInput": 1.25,
+        "output": 30
+      },
+      "ratesPer1MTokensUsd": {
+        "textInput": 0.75,
+        "imageInput": 1.2,
+        "cachedInput": 0.1875,
+        "output": 4.5
+      },
+      "minimumOutputTokensPerRequest": 3000,
+      "outputFloorPerRequestCny": 0.09,
+      "outputFloorPerRequestUsd": 0.0135,
+      "capPerImageCny": 0.15,
+      "capPerImageUsd": 0.0225,
+      "supportedProtocols": [
+        "image-generation",
+        "openai-response"
+      ],
+      "displayZh": "¥0.09–¥0.15/单张",
+      "displayEn": "$0.0135–$0.0225 / 1 image (¥0.09–¥0.15 CNY)",
+      "noteZh": "快速试稿与 GIF · 单张按 Token 计费，有封顶",
+      "noteEn": "Quick drafts and GIFs · capped token pricing",
+      "modelPageZh": "https://brioi.com/models/gpt-image-2-6/?model=gpt-image-2.6-flare",
+      "modelPageEn": "https://brioi.com/en/models/gpt-image-2-6/?model=gpt-image-2.6-flare"
+    },
+    {
+      "id": "nano-banana-3",
+      "name": "Nano Banana 3",
+      "vendor": "Google",
+      "category": "image",
+      "billing": "per_call",
+      "unit": "USD & CNY / call",
+      "perCallUsd": 0.0165,
+      "perCallCny": 0.11,
+      "perCallTiersUsd": [
+        {
+          "label": "1K（默认）",
+          "priceUsd": 0.0165
+        },
+        {
+          "label": "2K",
+          "priceUsd": 0.0255
+        },
+        {
+          "label": "4K",
+          "priceUsd": 0.057
+        },
+        {
+          "label": "8K",
+          "priceUsd": 0.169
+        }
+      ],
+      "perCallTiersCny": [
+        {
+          "label": "1K（默认）",
+          "priceCny": 0.11
+        },
+        {
+          "label": "2K",
+          "priceCny": 0.17
+        },
+        {
+          "label": "4K",
+          "priceCny": 0.38
+        },
+        {
+          "label": "8K",
+          "priceCny": 1.13
+        }
+      ],
+      "supportedProtocols": [
+        "gemini"
+      ],
+      "displayZh": "¥0.11/次 起",
+      "displayEn": "From $0.0165 / call (¥0.11 CNY)",
+      "officialReference": {
+        "zh": "$0.0336（1K）· $0.0504（2K）· $0.113（4K）· $0.3402（8K）/张",
+        "en": "$0.0336 (1K) · $0.0504 (2K) · $0.113 (4K) · $0.3402 (8K) / img",
+        "sourceName": "Google",
+        "sourceUrl": "https://ai.google.dev/gemini-api/docs/pricing",
+        "checked": "2026-12-09"
+      },
+      "noteZh": "新一代旗舰 · 1K–8K · Gemini 原生同步出图与多轮编辑",
+      "noteEn": "Next-gen 1K–8K · Gemini native image & editing",
+      "modelPageZh": "https://brioi.com/models/nano-banana-3/",
+      "modelPageEn": "https://brioi.com/en/models/nano-banana-3/"
+    },
+    {
+      "id": "seed-audio-1.5",
+      "name": "Seed Audio 1.5",
+      "vendor": "ByteDance",
+      "category": "multimodal",
+      "billing": "per_second",
+      "unit": "USD & CNY / second",
+      "startingRateUsd": 0.0022,
+      "perSecondUsd": {
+        "音频分轨": 0.0022,
+        "含视频参考/翻配": 0.015,
+        "文生/多模态配音": 0.0037
+      },
+      "startingRateCny": 0.015,
+      "perSecondCny": {
+        "音频分轨": 0.015,
+        "含视频参考/翻配": 0.1,
+        "文生/多模态配音": 0.025
+      },
+      "supportedProtocols": [
+        "audio-generation"
+      ],
+      "displayZh": "¥0.015 起/秒",
+      "displayEn": "From $0.0022 / sec (¥0.015 CNY)",
+      "officialReference": {
+        "zh": "¥0.35/分（分轨）· ¥1.00/分（配音）· ¥4–6/分（视频）",
+        "en": "$0.05/min (stems) · $0.15/min (gen) · $0.60–$0.90/min (video)",
+        "sourceName": "火山方舟",
+        "sourceNameEn": "Volcano Engine",
+        "sourceUrl": "https://docs.volcengine.com/docs/ark/model-pricing?lang=zh",
+        "checked": "2026-12-07"
+      },
+      "noteZh": "可控人声、多角色对白、音频分轨与视频翻配",
+      "noteEn": "Speech, multi-speaker dialogue, stem separation & dubbing",
+      "modelPageZh": "https://brioi.com/models/seed-audio-1-5/",
+      "modelPageEn": "https://brioi.com/en/models/seed-audio-1-5/"
+    }
+  ]
+}
